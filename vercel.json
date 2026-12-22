@@ -1,0 +1,6 @@
+{
+  "installCommand": "npm ci --include=dev && npm --prefix static/shipsense-ui ci --include=dev",
+  "buildCommand": "npm run build",
+  "outputDirectory": "static/shipsense-ui/dist",
+  "framework": null
+}
