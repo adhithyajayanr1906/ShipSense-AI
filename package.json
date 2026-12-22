@@ -1,0 +1,26 @@
+{
+  "name": "shipsense-ai",
+  "version": "1.0.0",
+  "description": "ShipSense AI — Explainable engineering intelligence platform for Atlassian Forge",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "typecheck:ui": "npm --prefix static/shipsense-ui run typecheck",
+    "build:ui": "npm --prefix static/shipsense-ui run build",
+    "build": "npm run typecheck && npm run build:ui",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint:forge": "forge lint"
+  },
+  "dependencies": {
+    "@forge/api": "^8.6.1",
+    "@forge/kvs": "^2.1.5",
+    "@forge/resolver": "^2.0.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}
