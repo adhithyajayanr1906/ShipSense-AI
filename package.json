@@ -7,7 +7,7 @@
   "scripts": {
     "typecheck": "tsc --noEmit",
     "typecheck:ui": "npm --prefix static/shipsense-ui run typecheck",
-    "build:ui": "npm --prefix static/shipsense-ui run build",
+    "build:ui": "node scripts/build-ui.mjs",
     "build": "npm run typecheck && npm run build:ui",
     "test": "vitest run",
     "test:watch": "vitest",
